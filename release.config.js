@@ -6,6 +6,11 @@ module.exports = {
             name: 'feature/*',
             prerelease: '${name.replace(/^feature\\//g, "")}',
             channel: '${name.replace(/^feature\\//g, "")}'
+        },
+        {
+            name: 'fix/*',
+            prerelease: '${name.replace(/^fix\\//g, "")}',
+            channel: '${name.replace(/^fix\\//g, "")}'
         }
     ]
 }
